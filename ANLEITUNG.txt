@@ -1,0 +1,19 @@
+HANDICAP-RAD (Fabric, Minecraft 26.3)
+
+Tasten (aenderbar unter Steuerung > Handicap-Rad):
+  9 = Gluecksrad drehen (nach jedem Sieg)
+  8 = alle Handicaps zuruecksetzen
+
+MOD BAUEN - Variante A (am PC, Windows)
+  1. Java 25 (JDK) installieren, z. B. von adoptium.net
+  2. ZIP entpacken, im Ordner HandicapRad eine Eingabeaufforderung oeffnen
+  3. eingeben:  gradlew.bat build     (dauert beim ersten Mal einige Minuten)
+  4. build/libs/handicaprad-1.0.0.jar in deinen mods-Ordner legen
+  5. Fabric Loader und Fabric API fuer 26.3 muessen installiert sein
+
+MOD BAUEN - Variante B (online, ohne Java)
+  1. Auf github.com ein neues Repository anlegen
+  2. Den INHALT des Ordners HandicapRad hochladen, auch den Ordner .github
+  3. Reiter "Actions" > build > fertigen Lauf oeffnen > HandicapRad-Mod herunterladen
+
+Wenn der Build mit einem Fehler abbricht: den roten Text an Claude schicken.

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "handicaprad",
+  "version": "1.0.0",
+  "name": "HandicapRad",
+  "description": "Gluecksrad mit 8 Handicaps",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "de.handicaprad.HandicapRad"
+    ]
+  },
+  "depends": {
+    "minecraft": "26.3",
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "handicaprad.mixins.json"
+  ]
+}
